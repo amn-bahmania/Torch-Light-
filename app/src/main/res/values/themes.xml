@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TorchX" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">#111111</item>
+        <item name="colorAccent">#FFC400</item>
+        <item name="android:windowBackground">#0E0E0E</item>
+    </style>
+</resources>

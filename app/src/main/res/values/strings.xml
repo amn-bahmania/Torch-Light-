@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Torch Light</string>
+    <string name="svc_channel_name">Torch Light</string>
+    <string name="svc_started">Torch Light</string>
+</resources>
